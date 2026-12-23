@@ -1,100 +1,180 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>VivahConnect</title>
-</head>
+\<!DOCTYPE html>
 
-<body>
+\<html> \<head>     \<title>VivahConnect\</title>
 
-    <center>
-        <h1>VivahConnect</h1>
-        <h3>Find Your Perfect Life Partner</h3>
-        <hr>
+```
+<style>
+    body {
+        font-family: Arial;
+        margin: 0;
+        background-color: #fff0f3;
+    }
 
-        <a href="#home">Home</a> |
-        <a href="#profiles">Profiles</a> |
-        <a href="#register">Register</a> |
-        <a href="#contact">Contact</a>
+    header {
+        background-color: #8e365b;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
 
-        <hr>
+    nav {
+        background-color: #542b46;
+        text-align: center;
+        padding: 15px;
+    }
 
-        <h2>Welcome to VivahConnect</h2>
-        <p>Find your perfect match and start a beautiful journey together.</p>
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+    }
 
-        <h3>Search Your Partner</h3>
+    .welcome {
+        text-align: center;
+        padding: 40px;
+        background-color: #f7d6e0;
+    }
 
-        Looking For:
-        <select>
-            <option>Bride</option>
-            <option>Groom</option>
-        </select>
+    .welcome h2 {
+        color: #8e365b;
+    }
 
-        Age:
-        <select>
-            <option>18-25</option>
-            <option>26-30</option>
-            <option>31-35</option>
-        </select>
+    .profiles {
+        text-align: center;
+        padding: 20px;
+    }
 
-        <button>Search</button>
+    .card {
+        display: inline-block;
+        background-color: white;
+        width: 220px;
+        padding: 20px;
+        margin: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 8px gray;
+    }
 
-        <hr>
+    button {
+        background-color: #8e365b;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
 
-        <h2 id="profiles">Featured Profiles</h2>
+    .register {
+        background-color: #f7d6e0;
+        text-align: center;
+        padding: 30px;
+    }
 
+    input {
+        padding: 10px;
+        margin: 8px;
+        width: 220px;
+    }
+
+    footer {
+        background-color: #542b46;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<header>
+    <h1>VivahConnect</h1>
+    <p>Find Your Perfect Life Partner</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#profiles">Profiles</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="welcome" id="home">
+    <h2>Welcome to VivahConnect</h2>
+    <p>Discover your perfect match and begin a beautiful journey.</p>
+
+    <h3>Search Your Partner</h3>
+
+    <select>
+        <option>Looking For</option>
+        <option>Bride</option>
+        <option>Groom</option>
+    </select>
+
+    <select>
+        <option>Select Age</option>
+        <option>18-25</option>
+        <option>26-30</option>
+        <option>31-35</option>
+    </select>
+
+    <button>Search</button>
+</section>
+
+<section class="profiles" id="profiles">
+    <h2>Featured Profiles</h2>
+
+    <div class="card">
         <h3>Ananya Sharma</h3>
-        <p>Age: 24 | City: Pune</p>
-        <p>Profession: Software Engineer</p>
+        <p>Age: 24</p>
+        <p>City: Pune</p>
+        <p>Profession: Engineer</p>
         <button>View Profile</button>
+    </div>
 
-        <hr>
-
+    <div class="card">
         <h3>Rahul Mehta</h3>
-        <p>Age: 27 | City: Mumbai</p>
+        <p>Age: 27</p>
+        <p>City: Mumbai</p>
         <p>Profession: Business Analyst</p>
         <button>View Profile</button>
+    </div>
 
-        <hr>
-
+    <div class="card">
         <h3>Priya Patil</h3>
-        <p>Age: 26 | City: Nashik</p>
+        <p>Age: 26</p>
+        <p>City: Nashik</p>
         <p>Profession: Doctor</p>
         <button>View Profile</button>
+    </div>
+</section>
 
-        <hr>
+<section class="register" id="register">
+    <h2>Create Your Profile</h2>
 
-        <h2 id="register">Create Your Profile</h2>
+    <form>
+        <input type="text" placeholder="Enter Your Name"><br>
 
-        <form>
-            Name: <input type="text" placeholder="Enter Name"><br><br>
+        <input type="email" placeholder="Enter Your Email"><br>
 
-            Email: <input type="email" placeholder="Enter Email"><br><br>
+        <input type="number" placeholder="Enter Your Age"><br>
 
-            Age: <input type="number" placeholder="Enter Age"><br><br>
+        <input type="text" placeholder="Enter Your City"><br>
 
-            Gender:
-            <input type="radio" name="gender"> Male
-            <input type="radio" name="gender"> Female
-            <br><br>
+        <button type="submit">Register Now</button>
+    </form>
+</section>
 
-            City: <input type="text" placeholder="Enter City"><br><br>
+<footer id="contact">
+    <h3>VivahConnect</h3>
+    <p>Email: support@vivahconnect.com</p>
+    <p>Contact: 9876543210</p>
+    <p>Copyright © 2026 VivahConnect</p>
+</footer>
+```
 
-            <input type="submit" value="Register">
-        </form>
+\</body>
+\</html>
 
-        <hr>
-
-        <h2 id="contact">Contact Us</h2>
-        <p>Email: support@vivahconnect.com</p>
-        <p>Phone: 9876543210</p>
-
-        <hr>
-
-        <h3>VivahConnect</h3>
-        <p>Connecting Hearts, Creating Memories.</p>
-        <p>Copyright © 2026 VivahConnect</p>
-
-    </center>
-
-</body>
-</html>
